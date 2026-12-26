@@ -9,17 +9,20 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="lead">CloudHill Desktop ("CloudHill"), a Windows desktop theme made by an individual developer. Effective 2026-12-22.</p>
+  <p class="lead">CloudHill Desktop ("CloudHill"), a Windows desktop theme made by an individual developer. Effective 2026-12-26.</p>
 
   <h2>Summary</h2>
   <p>CloudHill runs only on your PC. There is no CloudHill server and no account, and CloudHill collects no analytics.
     The data below stays on your PC unless this page says it is sent somewhere.</p>
 
   <h2>Google user data</h2>
-  <p>Connecting a Google account is optional. If you connect one, CloudHill asks Google for two read-only permissions:
+  <p>Connecting a Google account is optional. If you connect one, CloudHill asks Google for two read-only permissions,
     <code>https://www.googleapis.com/auth/calendar.calendarlist.readonly</code> (the list of your calendars) and
-    <code>https://www.googleapis.com/auth/calendar.events.readonly</code> (their events). If only one of them is
-    granted, CloudHill keeps nothing and takes the grant back.</p>
+    <code>https://www.googleapis.com/auth/calendar.events.readonly</code> (their events), and for
+    <code>https://www.googleapis.com/auth/calendar.events.owned</code> (see, create, change and delete events on calendars
+    you own). CloudHill uses the last one only to save new events you write in the widget; without it, CloudHill still
+    shows your events. If you do not grant both read-only permissions when you first connect, CloudHill keeps nothing and
+    asks Google to take the grant back; an account that is already connected stays connected as before.</p>
   <ul>
     <li><b>What is accessed:</b> the list of your calendars, and, for the calendars you have ticked in Google Calendar,
       the events from two months before the current month to fourteen months after it.</li>
@@ -29,8 +32,9 @@
       calendar on your desktop. The sign-in (a Google refresh token) is saved in
       <code>%LOCALAPPDATA%\CloudHill\google\token.bin</code>, encrypted with Windows (DPAPI) so that only your Windows
       account on that PC can read it.</li>
-    <li><b>How it is used:</b> only to show your events in the calendar widget. CloudHill never creates, changes or
-      deletes events.</li>
+    <li><b>How it is used:</b> to show your events in the calendar widget, and, when you write a new event there and press
+      Save, to save that event (title, date and time) in your primary Google calendar. CloudHill does not change or delete
+      your other events.</li>
     <li><b>Sharing:</b> Google user data is not sent to CloudHill, its developer, or any third party, is not sold, and
       is not used for advertising or to train AI models. Google user data moves only between your PC and Google.</li>
     <li><b>Refresh:</b> the widget downloads the events again at the interval set in its settings.</li>
@@ -69,13 +73,13 @@
   <hr>
   <section id="ko" lang="ko">
     <h1>개인정보처리방침</h1>
-    <p>구름언덕(CloudHill Desktop)은 개인 개발자가 만든 Windows 바탕화면 테마입니다. 시행일 2026-12-22.</p>
+    <p>구름언덕(CloudHill Desktop)은 개인 개발자가 만든 Windows 바탕화면 테마입니다. 시행일 2026-12-26.</p>
     <ul>
       <li>구름언덕은 사용자 PC에서만 동작합니다. 구름언덕 서버와 회원 가입은 없고, 사용 통계도 수집하지 않습니다.</li>
-      <li>구글 계정 연결은 선택입니다. 연결하면 보기 전용 권한 두 개(<code>calendar.calendarlist.readonly</code> 달력 목록, <code>calendar.events.readonly</code> 일정)만 요청합니다. 하나만 허용하면 아무것도 저장하지 않고 그 허용을 취소합니다.</li>
+      <li>구글 계정 연결은 선택입니다. 연결하면 보기 전용 권한 두 개(<code>calendar.calendarlist.readonly</code> 달력 목록, <code>calendar.events.readonly</code> 일정)와, 위젯에서 쓴 새 일정을 저장하는 권한 하나(<code>calendar.events.owned</code> 내 소유 캘린더의 일정 보기·만들기·고치기·지우기)를 요청합니다. 저장 권한은 위젯에서 쓴 새 일정을 저장하는 데만 쓰고, 거절해도 일정을 볼 수 있습니다. 처음 연결할 때 보기 권한 두 개를 모두 허용하지 않으면 아무것도 저장하지 않고 구글에 허용 취소를 요청합니다. 이미 연결된 계정은 그대로 둡니다.</li>
       <li>달력 목록과, 구글 캘린더에서 체크한 달력의 일정(이번 달 기준 두 달 전부터 14개월 뒤까지)을 받습니다. 저장하는 것은 일정의 ID·시작·끝 시간·제목과 달력 색뿐이며, 설명·장소·참석자·첨부는 저장하지 않습니다.</li>
-      <li>받은 일정은 바탕화면 달력 위젯을 그리는 데만 쓰고 이 PC의 위젯 폴더에만 저장합니다. 로그인 정보는 Windows 암호화(DPAPI)로 <code>%LOCALAPPDATA%\CloudHill\google\token.bin</code>에 저장되어, 그 PC의 그 Windows 계정에서만 읽을 수 있습니다.</li>
-      <li>구글 사용자 데이터를 개발자나 제3자에게 보내거나 팔지 않고, 광고나 AI 학습에 쓰지 않습니다. 일정을 만들거나 고치거나 지우지 않습니다.</li>
+      <li>받은 일정은 바탕화면 달력 위젯을 그리는 데만 쓰고 이 PC의 위젯 폴더에만 저장합니다. 위젯에서 새 일정을 쓰고 저장을 누르면 그 제목·날짜·시간을 구글의 내 기본 캘린더에 저장합니다. 로그인 정보는 Windows 암호화(DPAPI)로 <code>%LOCALAPPDATA%\CloudHill\google\token.bin</code>에 저장되어, 그 PC의 그 Windows 계정에서만 읽을 수 있습니다.</li>
+      <li>구글 사용자 데이터를 개발자나 제3자에게 보내거나 팔지 않고, 광고나 AI 학습에 쓰지 않습니다. 다른 일정을 고치거나 지우지 않습니다.</li>
       <li>구글 API에서 받은 정보의 사용과 전송은 Google API Services User Data Policy의 Limited Use 요구 사항을 따릅니다.</li>
       <li>삭제: 설정 창 → 계정 → 로그아웃을 누르면 구글에서 접근 권한을 취소하고 PC의 로그인 정보와 일정을 지웁니다. 원복 → 프로그램 제거로 지우면 데이터 폴더도 지웁니다. <a href="https://myaccount.google.com/permissions">구글 계정의 권한 페이지</a>에서도 취소할 수 있습니다. 인터넷이 끊긴 채 로그아웃하면 PC의 정보는 지워지지만 구글 쪽 취소는 되지 않으니, 이 페이지에서 직접 취소하세요.</li>
       <li>그 밖에 인터넷으로 보내는 것: 날씨 기능을 켜면 검색한 도시 이름과 고른 곳의 위도·경도를 Open-Meteo로 보냅니다. 설치할 때 요청하면 Rainmeter, 달력 스킨 Google Calendar Month(kuroken2002 제작), Lively Wallpaper, 구름언덕 Chrome 테마를 각 GitHub 배포 페이지에서 내려받습니다. 달력 위젯(공개 Rainmeter 스킨 기반)은 하루 한 번 GitHub에 스킨의 최신 버전 번호를 묻습니다. 이 요청들에는 일반 웹 요청과 같은 IP 주소 말고 개인 정보가 없습니다.</li>
