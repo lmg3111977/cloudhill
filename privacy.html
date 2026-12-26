@@ -21,8 +21,9 @@
     <code>https://www.googleapis.com/auth/calendar.events.readonly</code> (their events), and for
     <code>https://www.googleapis.com/auth/calendar.events.owned</code> (see, create, change and delete events on calendars
     you own). CloudHill uses the last one only to save new events you write in the widget; without it, CloudHill still
-    shows your events. If you do not grant both read-only permissions when you first connect, CloudHill keeps nothing and
-    asks Google to take the grant back; an account that is already connected stays connected as before.</p>
+    shows your events. If you do not grant both read-only permissions when you first connect, CloudHill keeps nothing.
+    What you did grant stays listed in your Google account until you remove it there (see "Deleting your data"); an account
+    that is already connected stays connected as before.</p>
   <ul>
     <li><b>What is accessed:</b> the list of your calendars, and, for the calendars you have ticked in Google Calendar,
       the events from two months before the current month to fourteen months after it.</li>
@@ -76,7 +77,7 @@
     <p>구름언덕(CloudHill Desktop)은 개인 개발자가 만든 Windows 바탕화면 테마입니다. 시행일 2026-12-26.</p>
     <ul>
       <li>구름언덕은 사용자 PC에서만 동작합니다. 구름언덕 서버와 회원 가입은 없고, 사용 통계도 수집하지 않습니다.</li>
-      <li>구글 계정 연결은 선택입니다. 연결하면 보기 전용 권한 두 개(<code>calendar.calendarlist.readonly</code> 달력 목록, <code>calendar.events.readonly</code> 일정)와, 위젯에서 쓴 새 일정을 저장하는 권한 하나(<code>calendar.events.owned</code> 내 소유 캘린더의 일정 보기·만들기·고치기·지우기)를 요청합니다. 저장 권한은 위젯에서 쓴 새 일정을 저장하는 데만 쓰고, 거절해도 일정을 볼 수 있습니다. 처음 연결할 때 보기 권한 두 개를 모두 허용하지 않으면 아무것도 저장하지 않고 구글에 허용 취소를 요청합니다. 이미 연결된 계정은 그대로 둡니다.</li>
+      <li>구글 계정 연결은 선택입니다. 연결하면 보기 전용 권한 두 개(<code>calendar.calendarlist.readonly</code> 달력 목록, <code>calendar.events.readonly</code> 일정)와, 위젯에서 쓴 새 일정을 저장하는 권한 하나(<code>calendar.events.owned</code> 내 소유 캘린더의 일정 보기·만들기·고치기·지우기)를 요청합니다. 저장 권한은 위젯에서 쓴 새 일정을 저장하는 데만 쓰고, 거절해도 일정을 볼 수 있습니다. 처음 연결할 때 보기 권한 두 개를 모두 허용하지 않으면 아무것도 저장하지 않습니다. 이때 허용한 기록은 구글 계정에 남으며, 아래 권한 페이지에서 지울 수 있습니다. 이미 연결된 계정은 그대로 둡니다.</li>
       <li>달력 목록과, 구글 캘린더에서 체크한 달력의 일정(이번 달 기준 두 달 전부터 14개월 뒤까지)을 받습니다. 저장하는 것은 일정의 ID·시작·끝 시간·제목과 달력 색뿐이며, 설명·장소·참석자·첨부는 저장하지 않습니다.</li>
       <li>받은 일정은 바탕화면 달력 위젯을 그리는 데만 쓰고 이 PC의 위젯 폴더에만 저장합니다. 위젯에서 새 일정을 쓰고 저장을 누르면 그 제목·날짜·시간을 구글의 내 기본 캘린더에 저장합니다. 로그인 정보는 Windows 암호화(DPAPI)로 <code>%LOCALAPPDATA%\CloudHill\google\token.bin</code>에 저장되어, 그 PC의 그 Windows 계정에서만 읽을 수 있습니다.</li>
       <li>구글 사용자 데이터를 개발자나 제3자에게 보내거나 팔지 않고, 광고나 AI 학습에 쓰지 않습니다. 다른 일정을 고치거나 지우지 않습니다.</li>
